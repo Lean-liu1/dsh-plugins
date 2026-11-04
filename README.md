@@ -8,6 +8,9 @@
 https://cdn.jsdelivr.net/gh/Lean-liu1/dsh-plugins@main/index.json
 ```
 
+它已作为第三个索引源配置在本机 DSH 的 `~/.dsh/profiles/web/cordis.patch.yml` 中，
+在「插件 → 发现 → 索引源」里选择「我的 DSH 插件」即可查看（当前插件列表为空）。
+
 （GitHub raw 地址是 `https://raw.githubusercontent.com/Lean-liu1/dsh-plugins/main/index.json`，网络不通时用上面的 jsDelivr 镜像。）
 
 ## 添加一个插件
